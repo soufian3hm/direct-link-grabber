@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Direct Link Grabber</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <header class="top">
+    <div class="title-row">
+      <h1>Direct links</h1>
+      <button id="rescan" class="ghost" title="Scan the current tab again">Rescan</button>
+    </div>
+    <p id="source" class="source" title=""></p>
+    <div class="meter" aria-hidden="true"><div id="meterFill"></div></div>
+    <div class="stats" id="stats" aria-live="polite">
+      <span><b id="sTotal">0</b> found</span>
+      <span><b id="sOk">0</b> ready</span>
+      <span><b id="sFail">0</b> failed</span>
+    </div>
+  </header>
+
+  <section id="actions" class="actions" hidden>
+    <button id="copyAll" class="primary">Copy all links</button>
+    <button id="saveTxt" class="ghost">Save .txt</button>
+    <button id="retry" class="ghost" hidden>Retry failed</button>
+  </section>
+
+  <main>
+    <div id="empty" class="empty">
+      <p class="empty-h">Open a FitGirl paste</p>
+      <p>Go to a <code>paste.fitgirl-repacks.site</code> page, then open this panel. Every link on it is resolved to a direct download URL automatically.</p>
+    </div>
+    <ol id="list" class="list" hidden></ol>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="panel.js"></script>
+</body>
+</html>
